@@ -1,0 +1,2 @@
+# Optional browser automation runtime. Chromium is installed separately.
+playwright>=1.40.0,<2.0.0

@@ -1,0 +1,5 @@
+# Aggregated prototype installation; core runtime itself uses only stdlib.
+-r requirements-ai.txt
+-r requirements-browser.txt
+-r requirements-vision.txt
+-r requirements-dev.txt

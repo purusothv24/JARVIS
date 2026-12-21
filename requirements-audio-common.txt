@@ -1,0 +1,2 @@
+# Shared by voice adapters and tests that exercise their audio conversion path.
+numpy>=2.1.0,<3.0.0

@@ -1,0 +1,3 @@
+# Test framework and NumPy for tests of optional voice audio conversion.
+pytest>=8.0.0,<10.0.0
+-r requirements-audio-common.txt

@@ -1,0 +1,2 @@
+# Screenshot/image support through PIL.ImageGrab on Windows.
+Pillow>=11.0.0,<13.0.0

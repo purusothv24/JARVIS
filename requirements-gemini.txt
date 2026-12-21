@@ -1,0 +1,2 @@
+# Optional official Google Gen AI SDK for the Gemini Developer API.
+google-genai>=3.0.0,<4.0.0

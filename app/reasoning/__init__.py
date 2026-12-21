@@ -1,0 +1,50 @@
+from .ai_decomposer import AIReasoningDecomposer, AIReasoningError
+from .capability_selection import CapabilitySelectionEngine
+from .engine import (
+    ReasoningEngine,
+    ReasoningRequest,
+    parse_reasoning_request,
+    present_reasoning_decision,
+)
+from .models import (
+    CapabilityAssessment,
+    CapabilityAvailability,
+    CapabilityCandidateAssessment,
+    CapabilitySelectionStatus,
+    CandidateEligibility,
+    ExplicitConstraint,
+    ProposedAction,
+    ProviderState,
+    ReasoningDecision,
+    ReasoningDecisionStatus,
+    RelevantContext,
+    RequiredInformation,
+    Subgoal,
+    SubgoalCapabilitySelection,
+    UserObjective,
+)
+
+__all__ = [
+    "AIReasoningDecomposer",
+    "AIReasoningError",
+    "CapabilitySelectionEngine",
+    "CapabilityAssessment",
+    "CapabilityAvailability",
+    "CapabilityCandidateAssessment",
+    "CapabilitySelectionStatus",
+    "CandidateEligibility",
+    "ExplicitConstraint",
+    "ProposedAction",
+    "ProviderState",
+    "ReasoningDecision",
+    "ReasoningDecisionStatus",
+    "ReasoningEngine",
+    "ReasoningRequest",
+    "RelevantContext",
+    "RequiredInformation",
+    "Subgoal",
+    "SubgoalCapabilitySelection",
+    "UserObjective",
+    "parse_reasoning_request",
+    "present_reasoning_decision",
+]

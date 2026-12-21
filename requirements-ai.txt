@@ -1,0 +1,3 @@
+# Optional OpenAI SDK; Gemini is installed separately via requirements-gemini.txt.
+# Windows Credential Manager support uses the operating-system API (no package).
+openai>=1.50.0,<2.0.0
