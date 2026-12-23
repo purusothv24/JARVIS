@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="title desc">
+<title id="title">JARVIS system architecture</title><desc id="desc">Text or local speech enters the core and intent resolution. Conversation goes to the configured model; task planning goes through permission checks to enabled tools. Both paths return a result to terminal or local speech.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b29"/><stop offset="1" stop-color="#08111c"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L9 5L0 10Z" fill="#73b8ce"/></marker></defs>
+<rect x="1" y="1" width="998" height="758" rx="22" fill="url(#bg)" stroke="#355367"/>
+<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle"><text x="500" y="43" fill="#85d9ed" font-size="13" letter-spacing="4">J A R V I S  /  SYSTEM ARCHITECTURE</text><text x="500" y="77" fill="#f1f7fb" font-size="25" font-weight="600">Intelligent request processing</text></g>
+<g fill="none" stroke="#73b8ce" stroke-width="2.2" marker-end="url(#arrow)"><path d="M500 151V177"/><path d="M500 245V262H260V285"/><path d="M500 245V262H740V285"/><path d="M260 345V375"/><path d="M740 345V375"/><path d="M740 435V465"/><path d="M260 435V555H500V575"/><path d="M740 525V555H500V575"/><path d="M500 625V654"/></g>
+<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" font-size="19" fill="#eef7fc" stroke-width="1.4">
+<g><rect x="330" y="99" width="340" height="52" rx="10" fill="#172c40" stroke="#5e9eb7"/><text x="500" y="132">Text or local speech</text></g>
+<g><rect x="310" y="177" width="380" height="68" rx="12" fill="#16445a" stroke="#78d9ef" stroke-width="2"/><text x="500" y="205" font-weight="700">JARVIS Core</text><text x="500" y="228" font-size="15" fill="#b7e2ef">Intent resolution</text></g>
+<g><rect x="110" y="285" width="300" height="60" rx="10" fill="#1a3040" stroke="#527d94"/><text x="260" y="322">Conversation</text></g>
+<g><rect x="590" y="285" width="300" height="60" rx="10" fill="#1a3040" stroke="#527d94"/><text x="740" y="322">Task planner</text></g>
+<g><rect x="110" y="375" width="300" height="60" rx="10" fill="#1a3040" stroke="#527d94"/><text x="260" y="412">Configured AI model</text></g>
+<g><rect x="590" y="375" width="300" height="60" rx="10" fill="#203c38" stroke="#78c5ac"/><text x="740" y="412">Permission checks</text></g>
+<g><rect x="590" y="465" width="300" height="60" rx="10" fill="#1a3040" stroke="#527d94"/><text x="740" y="502">Enabled tools</text></g>
+<g><rect x="350" y="575" width="300" height="50" rx="10" fill="#172c40" stroke="#5e9eb7"/><text x="500" y="607">Result</text></g>
+<g><rect x="310" y="654" width="380" height="55" rx="10" fill="#16445a" stroke="#78d9ef"/><text x="500" y="688">Terminal or local speech</text></g>
+<text x="500" y="739" font-size="11" letter-spacing="2" fill="#91aab9">V0.1.0  /  EXPERIMENTAL PROTOTYPE</text></g></svg>
